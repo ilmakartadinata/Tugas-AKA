@@ -1,0 +1,7 @@
+{
+  "name": "tubes-aka-fibonacci",
+  "version": "1.0.0",
+  "scripts": {
+    "mulai": "node main.js"
+  }
+}
